@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://www.stdalfourskinwhiteningcream.com/sitemap.xml

@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "optimistic-keel-396106",
+  "private_key_id": "f9bb9cb3701f216d8fa2bac112ad938be95b8029",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDeyqKUBDbP+YFO\ncLajnF+dMgj6SCtaqCc7fQNifCeBEPUrnf7KAeu+Zt9OgHOkO0//qxPjF5B95Eh/\nn2h1XCn/ZTkk0poxG1lJptgiJfo4NHD8eCNi3QjxaWt1oRkDKLH1o64K+y4naHlR\nP0W/5RFkhINyHHISo8wuQNByxIdM0c6wGlYy8NhcsPtJgE2lEp+WkyZiWvFxigB3\nl6PvL2NEwO7TexPHdKgPgTILgpFjLPt0rrZ0yYub2KPNPX5/TCkBBffCkjczkGqS\nyAV3mZ4kmVSFBIHDwumyaSqyMZ1gZSfxG/oGUdIyektgRbJAs7lQQyJ62VYX1aN9\n3QwcGZYlAgMBAAECgf90kFmd7Ryb6ngPLbLa+YsZPOCsc7qESXAk+/EPgLseSQch\nx+zAjV807QV098YDNn8JI8VG9jTjFtNdwbclf1kYT9RubJD86YwZ4Ws5r5K+AAda\nWaWXtb6ThAtQjz8J91AAGaA1wy9ZjXdZjfsX7m9AemnFZcEw1MVXqshxEtXb444f\nUI5fsL48d2381/1FALNLHWeGr/T0lJXkXmDGVcAvhxgTxOgjlg1JO0MQjmvlpyuG\nDq4IH5fQpBXShP8UOjpmfbrgrlUQssLg84kyQWicdfnmTyD+zG9z4IYx/SDTTOrK\nsdmtpJHozkUVKF1MML4asVN11p1t0C8umlVZZsECgYEA+gD9Irg6OEKb+p58vK6I\nf+ySjGZCaCl2vhwcwNo2kYMhDBUBiFrOJyRgMq4Spn88Ex4I95Q9oBc98DwA5bNH\nqjYDC0ZWDupRbXrkgZzEaUI65psUv6jUHKJ8wkeJAKyB9ibWZQr86fWdve9u0p+u\nfKPSOud6beUXjTovmJg58+UCgYEA5CKQYTHucaSXeROFlBGQKlaZiWaoR7TEESYH\nTmLzZp217DDkBCXsVVbk4cPyo+uOwdIDzn9yT7Sq6Ru4IYRB44053+0DKwYWYv7o\nnaAeKJoUftYHL3IajVPE3GmWUHgul1hKUPDscvUJ5iSA1G2+MR7VPpDZeRUYbfct\naQyPdUECgYBc060qDRmg9iqQXfSW4n9QcHjhpL6Xin3KjQmoGd4VHYlRwSL2jDDr\nm7gUWUoXhDq8JnTR6LsRDFA1OTJkF7NOYguzTgR6OUrOyci6z4imRK82HPMRTxCj\nKToFsSYPl/4Rdc45amEKReayNYsCrcPOB83xjS2KTHv4Nlih4jPyeQKBgQDDl06p\nxiFklXS4faA8voIXin/AaZ9FOxoOicgh0HxWMkjS42falpj04bcCSPkyyLZwPhq9\nZE8hPwh5KybGtZm3+lDwR0g8DtAKt/m/ipPQw6lmxSEL8IwLNxLE1lHlU+S+JRgy\nJRzTwnpmMk2x0xUJECJLreyF/yweu5jXQ8mLAQKBgQC34uq8MWYbGylxH8Cwtnvp\nYZGQj52MYlnNrwRCwvIYI5X6A/MZn2bUBSDykF7IcsnHUz3crxuFtc6DmKUKG5Lf\nXaWTAqPSjHrPVFjUIaegII0MUQGhHtHum4S7vnFp5kQVPXNJuND6/aMdaxylfGzy\nL70NLY/bRIrYBIWDru3JEg==\n-----END PRIVATE KEY-----\n",
+  "client_email": "ga4-service-account@optimistic-keel-396106.iam.gserviceaccount.com",
+  "client_id": "116369925421180647025",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ga4-service-account%40optimistic-keel-396106.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

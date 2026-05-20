@@ -1,0 +1,52 @@
+﻿
+.feedback {
+    bottom: 0;
+    float: right;
+    position: fixed;
+    right: 0;
+    z-index: 1000;
+}
+.feedback a {
+     background: none repeat scroll 0 0 #002214;
+    border-radius: 5px 5px 0 0;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    height: 35px;
+    padding: 5px;
+}
+.feedback a:hover
+{
+    color:#fff !important;
+}
+.feedback .form {
+    background: none repeat scroll 0 0 #fff;
+    clear: both;
+    display: none;
+    height: 250px;
+    padding: 15px;
+    padding-top:5px;
+    
+}
+.feedback .status {
+    font-size: 16px;
+}
+.contact-us {
+    bottom: 0;
+    float: left;
+    position: fixed;
+    z-index: 1000;
+}
+.contact-us a {
+    background: none repeat scroll 0 0 #4081E5;
+    border-radius: 5px 5px 0 0;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    height: 23px;
+    padding: 5px;
+}

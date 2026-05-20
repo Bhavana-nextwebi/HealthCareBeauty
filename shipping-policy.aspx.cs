@@ -1,0 +1,15 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class shipping_policy : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        Page.MetaDescription = "Explore our seamless Shipping Policy at HealthcareBeauty – delivering wellness essentials with care. Shop worry-free today!";
+
+    }
+}

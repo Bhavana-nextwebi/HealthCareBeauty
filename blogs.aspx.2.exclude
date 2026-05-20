@@ -1,0 +1,80 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="blogs.aspx.cs" Inherits="blogs" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <meta name="keywords" content="Buy Skin whitening Creams, Soaps, Injections & Pills In India" />
+   <meta name="description" content="Buy Skin whitening Creams, Soaps, Injections & Pills In India">
+    <meta name="og:title" content="Blogs | Healthcare Beauty"/>
+    <meta name="og:type" content="Website"/>
+    <meta name="og:url" content="#"/>
+    <meta name="og:image" content="#"/>
+    <meta name="og:site_name" content="Healthcare Beauty"/>
+    <meta name="og:description" content="Healthcare Beauty Blogs for Ayurvedic products. Read Blogs about Ayurvedic Products through online. Healthcare Beauty updating each & every ayurvedic blogs at Healthcare Beauty Website"/>
+    <style>
+        
+        .blogp h6 {
+            height: 47px;
+        }
+    </style>
+<script type='application/ld+json'> { "@context": "http://www.schema.org", "@type": "Product", "brand": "Healthcare Beauty", "name": "Reviews", "image": "https://www.healthcarebeauty.com/images/five-stars-review.png", "description": "I read Ayurvedic Skin Care products form Healthcare Beauty Blogs through Online. I Got confident about Indian Ayurvedic products", "aggregateRating": { "@type": "aggregateRating", "ratingValue": "5", "reviewCount": "4651" } } </script>
+
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
+    <section>
+        <img src="/images/blog-banner.jpg">
+    </section>
+
+    <div class="container blogs1 blogp">
+            <div class="text-black1 text-center">
+                <h2 class="text-primary m-b10">BLOGS</h2>
+                <div class="dlab-separator-outer m-b0">
+                    <div class="dlab-separator text-primary style-icon"><i class="flaticon-spa text-primary"></i></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 col-md-4">
+                    <div class="blog-div">
+                        <img src="images/blogs/1.png" class="img-responsive" /><br />
+                        <h6>Dr James Glutathione In India</h6>
+                        <p class="blog-text">Dr James Glutathione Skin Whitening Pills are very effective for skin whitening, reducing hyper-pigmentation, dark spots and skin dullness. The main..</p>
+                        <a href="blogs.aspx" class="btn btn-primary">Read more »</a>
+                        <%--<span>by Mounika 
+                        <p class="bdate">08/14/2017</p>
+                        <p class="title"><i>SKIN WHITENING PILLS</i></p>
+                        <a href="#" class="readmore">Read more »</a>
+                    </span>--%>
+                    </div> 
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <div class="blog-div">
+                        <img src="images/blogs/2.jpg" class="img-responsive" /><br />
+                        <h6>Best Herbal Weight Gain Capsules in India</h6>
+                        <p class="blog-text">A clinically proven health care product, Health Tone has been a choice of many from a decade. Its ingredients comprise natural extracts blends of Thai Herbs..</p>
+                        <a href="blogs.aspx" class="btn btn-primary">Read more »</a>
+                    <%--<span>by Mounika 
+                        <p class="bdate">05/15/2018</p>
+                        <p class="title"><i>WEIGHT GAIN CAPSULES</i></p>
+                        <a href="#" class="readmore">Read more »</a>
+                    </span>--%>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-4">
+                    <div class="blog-div">
+                    <img src="images/blogs/3.png" class="img-responsive" /> <br />
+                        <h6>Use skin whitening injections for brighter and fair skin</h6>
+                        <p class="blog-text">Experts opine that glutathione is the most efficient antioxidant available on the earth, which can clean the liver, help in the detoxification of the body, and help in..</p>
+                        <a href="blogs.aspx" class="btn btn-primary">Read more »</a>
+                    <%--<span>by Mounika 
+                        <p class="bdate">03/13/2018</p>
+                        <p class="title"><i>SKIN WHITENING INJECTIONS</i></p>
+                        <a href="#" class="readmore">Read more »</a>
+                    </span>--%>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</div>
+
+</asp:Content>
+

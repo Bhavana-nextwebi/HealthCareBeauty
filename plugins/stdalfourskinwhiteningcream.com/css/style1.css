@@ -1,0 +1,81 @@
+﻿
+
+.divrounds
+{
+-moz-border-radius: 5px;
+-webkit-border-radius: 5px;
+border-radius: 5px;
+/*IE 7 AND 8 DO NOT SUPPORT BORDER RADIUS*/
+background-color:#ffffff;
+}
+.divtxt
+{
+  font-size:14px;
+	}
+	
+.txtbox_css
+{
+    background-image: url('Images/form_bg.jpg');
+    background-repeat: repeat-x;
+    border: 1px solid #c9c9c9;
+    padding-left: 8px;
+    padding-top: 3px;
+    color: #555555;
+    margin-right: 4px;
+    margin-bottom: 4px;
+    margin-top: 5px;
+    font-family: tahoma, arial, sans-serif;
+    display: inline-block;
+    font-size: 13px;
+    width:220px;
+}
+
+.txtbox_css:focus
+{
+    border: 1px solid #4090fe;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3) inset;
+    outline: medium none;
+    vertical-align:top;
+}
+
+.txtbox_css:hover
+{
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2) inset;
+}
+
+.btnsubmit
+{
+    background-color: #21374c;
+    background-image: -moz-linear-gradient(center top , #21374c, #4787ED);
+    border: 1px solid #21374c;
+    color: #FFFFFF;
+    text-shadow: 0 1px rgba(0, 0, 0, 0.1);
+    height: 25px;
+}
+
+.divrounds
+{
+	-moz-border-radius: 5px;
+-webkit-border-radius: 5px;
+border-radius: 5px;
+/*IE 7 AND 8 DO NOT SUPPORT BORDER RADIUS*/
+-moz-box-shadow: inset 0px 0px 4px #01438D;
+-webkit-box-shadow: inset 0px 0px 4px #01438D;
+box-shadow: inset 0px 0px 4px #01438D;
+/*Inner elements should not cover inner shadows*/
+/*Chrome renders inset shadows incorrectly with border-radius*/
+/*IE 7 AND 8 DO NOT SUPPORT INSET SHADOWS*/
+
+background-color:#FFF7D6;
+
+
+	}
+	
+	.divover
+	{
+		 padding-bottom:10px;
+		}
+		.divover:hover
+		{
+			 background-color:#f5f000;
+			}
